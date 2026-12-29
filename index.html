@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ask questions about a PDF or text file with AI that runs in your browser.">
+  <title>Ask My Docs</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Ask My Docs</h1>
+    <p>Open a document, ask a question, and see the exact passage the answer came from. The AI runs in this tab, so your file never leaves your device.</p>
+  </header>
+  <main>
+    <section class="open" aria-label="Document">
+      <label class="button" for="file">Open PDF or text file</label>
+      <input id="file" type="file" accept=".pdf,.txt,.md">
+      <button id="sample" class="button quiet" type="button">Try the sample</button>
+      <p id="document">No document open</p>
+      <p id="status" role="status">The first run downloads about 90 MB of models. Later runs use the browser cache.</p>
+    </section>
+    <section aria-label="Question">
+      <form id="form">
+        <label for="question">Your question</label>
+        <div class="row">
+          <input id="question" type="text" autocomplete="off" placeholder="How long can I borrow a laptop?" disabled>
+          <button id="ask" class="button" type="submit" disabled>Ask</button>
+        </div>
+      </form>
+      <div id="suggestions"></div>
+      <div id="results" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
