@@ -1,0 +1,11 @@
+{
+  "name": "ask-my-docs",
+  "version": "1.0.0",
+  "description": "Ask questions about your documents with AI that runs in the browser",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test"
+  }
+}
